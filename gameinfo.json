@@ -261,6 +261,12 @@
 			"reason": "Session crasher",
 			"rid": "286040506",
 			"added": "08.11.2026"
+		},
+		{
+			"name": "W0xH0llyw00d",
+			"reason": "Session crasher",
+			"rid": "308143883",
+			"added": "27.11.2026"
 		}
 	]
 }
